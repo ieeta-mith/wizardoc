@@ -1,5 +1,5 @@
 from io import BytesIO
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 
 class DocxPopulationService:
